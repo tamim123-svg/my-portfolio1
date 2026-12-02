@@ -1,0 +1,229 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: #f7f5f0;
+            color: #454b43;
+        }
+
+        /* Navigation */
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            border-bottom: 1px solid #e5e0d8;
+        }
+
+        .logo {
+            font-size: 20px;
+            letter-spacing: 3px;
+            color: #71836f;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #656b61;
+            font-family: Arial, sans-serif;
+            font-size: 13px;
+        }
+
+        /* Welcome section */
+
+        header {
+            text-align: center;
+            padding: 100px 20px 85px;
+            background: #e9e6df;
+        }
+
+        .subtitle {
+            font-family: Arial, sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            font-size: 11px;
+            color: #a1858d;
+            margin-bottom: 25px;
+        }
+
+        h1 {
+            font-size: clamp(42px, 7vw, 68px);
+            font-weight: normal;
+            color: #596d59;
+            margin-bottom: 20px;
+        }
+
+        header p {
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            line-height: 1.8;
+            color: #77766f;
+        }
+
+        /* Portfolio section */
+
+        .portfolio {
+            padding: 75px 8%;
+            text-align: center;
+        }
+
+        .portfolio h2 {
+            font-size: 34px;
+            font-weight: normal;
+            color: #596d59;
+            margin-bottom: 15px;
+        }
+
+        .description {
+            font-family: Arial, sans-serif;
+            color: #85847c;
+            font-size: 14px;
+            line-height: 1.8;
+            margin-bottom: 35px;
+        }
+
+        /* Portfolio preview */
+
+        .preview {
+            max-width: 1050px;
+            margin: auto;
+            padding: 12px;
+            background: white;
+            border: 1px solid #e6e1d9;
+            border-radius: 12px;
+            box-shadow: 0 12px 35px rgba(70, 75, 65, 0.08);
+        }
+
+        iframe {
+            width: 100%;
+            height: 650px;
+            border: none;
+            border-radius: 6px;
+            display: block;
+        }
+
+        /* Button */
+
+        .button {
+            display: inline-block;
+            margin-top: 35px;
+            padding: 15px 32px;
+            background: #829580;
+            color: white;
+            text-decoration: none;
+            font-family: Arial, sans-serif;
+            font-size: 13px;
+            letter-spacing: 1px;
+            border-radius: 4px;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background: #647963;
+            transform: translateY(-3px);
+        }
+
+        /* Footer */
+
+        footer {
+            text-align: center;
+            padding: 30px 15px;
+            background: #596d59;
+            color: #f7f5f0;
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+            letter-spacing: 1px;
+        }
+
+        /* Mobile */
+
+        @media (max-width: 600px) {
+            nav {
+                padding: 20px;
+            }
+
+            header {
+                padding: 75px 20px;
+            }
+
+            .portfolio {
+                padding: 60px 5%;
+            }
+
+            iframe {
+                height: 450px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">PORTFOLIO.</div>
+        <a href="#portfolio">EXPLORE MY WORK ↗</a>
+    </nav>
+
+    <header>
+        <div class="subtitle">WELCOME TO MY WORLD</div>
+
+        <h1>My Creative Space.</h1>
+
+        <p>
+            A little collection of my work, ideas,
+            creativity and personal journey.
+        </p>
+    </header>
+
+    <section class="portfolio" id="portfolio">
+
+        <h2>Explore My Work</h2>
+
+        <p class="description">
+            Discover my portfolio and take a look at
+            the things I've created and accomplished.
+        </p>
+
+        <div class="preview">
+
+            <iframe src="https://www.canva.com/design/DAHcmLu4TQE/-dv2fm9B6Kk4nfkFwd8sCQ/view?embed"
+                    allowfullscreen>
+            </iframe>
+
+        </div>
+
+        <a href="https://emu-737ktd.my.canva.site/dahcmlu4tqe"
+           target="_blank"
+           class="button">
+
+            VIEW FULL PORTFOLIO ↗
+
+        </a>
+
+    </section>
+
+    <footer>
+        © 2026 MY PORTFOLIO · ALL RIGHTS RESERVED
+    </footer>
+
+</body>
+</html>
